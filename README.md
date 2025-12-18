@@ -14,8 +14,8 @@ Este projeto mostra como configurar um ambiente de desenvolvimento Django totalm
 - Facilidade de execução
 - Organização profissional do projeto
 - Base sólida para evoluir para produção
+- Testes automatizados
 
-Ideal para estudos, entrevistas técnicas e portfólio.
 
 ---
 
