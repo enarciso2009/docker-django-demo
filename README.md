@@ -62,44 +62,43 @@ Você verá a página inicial do projeto rodando dentro de um container Docker.
 
 🎯 Objetivo do Projeto
 
-    * Este projeto foi desenvolvido com foco em:
+   * Este projeto foi desenvolvido com foco em:
 
-    * Uso prático de Docker com Django
+   * Uso prático de Docker com Django
 
-    * Organização de projetos Django
+   * Organização de projetos Django
 
-    * Criação de apps e templates
+   * Criação de apps e templates
 
-    * Boas práticas de versionamento com Git/GitHub
+   * Boas práticas de versionamento com Git/GitHub
 
-    * Preparação de um projeto para portfólio profissional
+   * Preparação de um projeto para portfólio profissional
 
 ---
 
 📚 Possíveis Evoluções
 
-    * Algumas melhorias planejadas ou possíveis:
+   * Algumas melhorias planejadas ou possíveis:
 
-    * Integração com PostgreSQL
+   * Integração com PostgreSQL
 
-    * Separação de settings (dev / prod)
+   * Separação de settings (dev / prod)
 
-    * Uso de variáveis de ambiente
+   * Uso de variáveis de ambiente
 
-    * Docker Compose com múltiplos serviços
+   * Docker Compose com múltiplos serviços
 
-    * Testes automatizados
+   * Testes automatizados
 
-    * CI/CD com GitHub Actions
+   * CI/CD com GitHub Actions
 
-    * Deploy em cloud (Render, Railway, AWS, etc.)
+   * Deploy em cloud (Render, Railway, AWS, etc.)
 
 ---
 
-Autor
-Everton Narciso
-Desenvolvedor Python 
-    *GitHub: https://github.com/enarciso2009
-
+Autor:
+   Everton Narciso - 
+   Desenvolvedor Python
+   * GitHub: https://github.com/enarciso2009
 
 ---
